@@ -19,6 +19,7 @@ func TestDefaultIsValid(t *testing.T) {
 }
 
 func TestApply(t *testing.T) {
+	t.Setenv("HOME", "/home/tester")
 	c := Default()
 	err := c.Apply(`
 [general]
@@ -57,6 +58,9 @@ dirty = true
 	}
 	if !c.DiskAll || len(c.DiskFolders) != 3 {
 		t.Errorf("disk = %+v", c.DiskFolders)
+	}
+	if len(c.DiskFolders) == 3 && c.DiskFolders[2] != "/home/tester" {
+		t.Errorf("$HOME not expanded: %v", c.DiskFolders)
 	}
 	if !c.PublicIP || !c.CPUUsage || !c.Git || !c.GitDirty {
 		t.Errorf("opt-in flags not applied: %+v", c)

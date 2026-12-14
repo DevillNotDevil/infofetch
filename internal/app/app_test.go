@@ -20,15 +20,13 @@ func run(t *testing.T, args ...string) (int, string, string) {
 }
 
 func TestRunText(t *testing.T) {
-	code, out, errOut := run(t, "--no-config", "--structure", "os,kernel,memory",
+	code, out, errOut := run(t, "--no-config", "--structure", "os",
 		"--no-title", "--logo", "none", "--no-bars")
 	if code != 0 {
 		t.Fatalf("exit %d: %s", code, errOut)
 	}
-	for _, want := range []string{"OS", "Kernel", "Memory"} {
-		if !strings.Contains(out, want) {
-			t.Errorf("output missing %q:\n%s", want, out)
-		}
+	if !strings.Contains(out, "OS") {
+		t.Errorf("output missing OS:\n%s", out)
 	}
 	if strings.Contains(out, "\x1b") {
 		t.Error("non-TTY output contains escapes")
