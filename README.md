@@ -1,5 +1,7 @@
 # Devill's InfoFetch
 
+[![CI](https://github.com/DevillNotDevil/infofetch/actions/workflows/ci.yml/badge.svg)](https://github.com/DevillNotDevil/infofetch/actions/workflows/ci.yml)
+
 A detailed, fast system-information fetch for the terminal — written from
 scratch in Go, with no cgo and no third-party dependencies.
 
