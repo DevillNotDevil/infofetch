@@ -1,47 +1,39 @@
 # Contributing to Devill's InfoFetch
 
-Thanks for wanting to help. This page covers the licensing side of
-contributions. Add your usual coding and workflow notes below it.
+Devill's InfoFetch is written and maintained solely by **Devill**
+([@DevillNotDevil](https://github.com/DevillNotDevil)).
 
-## How contributions are licensed
+## Code contributions are not accepted
 
-Devill's InfoFetch is licensed under the [GNU General Public License v3](LICENSE).
-By submitting a contribution (a pull request, patch, issue with code, or
-anything similar), you agree that:
+External code contributions are not accepted. This is intentional:
 
-1. **You have the right to submit it.** You wrote it yourself, or you have
-   permission from whoever owns it, and it doesn't contain code or material you
-   aren't allowed to share. If your employer has rights over your work, you have
-   their permission.
-2. **It comes under the project's license.** Your contribution is licensed under
-   the GPL-3.0, like the rest of the project.
-3. **The maintainer can offer other licenses too.** You grant
-   Devill a perpetual, worldwide, non-exclusive, royalty-free,
-   irrevocable license to use, copy, modify, distribute, sublicense and relicense
-   your contribution, including under other terms, such as the ones described in
-   [ALTERNATIVE-LICENSING.md](ALTERNATIVE-LICENSING.md). The GPL version stays
-   available to everyone.
-4. **You keep your copyright.** You still own what you wrote and can use it
-   elsewhere however you like.
-5. **No warranty.** You provide it as is, and you aren't obliged to provide
-   support.
+- The project is an independent, from-scratch implementation, and every line
+  is authored by the maintainer.
+- Keeping one copyright holder keeps the licensing simple and makes the
+  separate licensing option in
+  [ALTERNATIVE-LICENSING.md](ALTERNATIVE-LICENSING.md) possible.
+- Pull requests, patches and code snippets from anyone else will be closed
+  without review. Opening a pull request does not transfer any rights, and the
+  maintainer will not incorporate it.
 
-If you're not comfortable with point 3, say so in your pull request. It can
-still be discussed.
+Please don't spend time preparing a patch.
 
-## Sign off your commits
+## Bug reports and ideas
 
-Add a sign-off line to each commit to confirm the above:
+Bug reports are welcome through the issue tracker. A useful report includes:
 
-```
-Signed-off-by: Your Name <you@example.com>
-```
+- `infofetch --version`
+- your distribution and version
+- the exact command you ran
+- the relevant output of `infofetch --doctor`
+- what you expected and what happened instead
 
-`git commit -s` adds it for you. Contributions without a sign-off may be asked to
-add one before they're merged.
+Feature requests may be read, but they are not promises. Security issues
+should go to **contact@dvx.asia** as described in [SECURITY.md](SECURITY.md),
+not the public tracker.
 
-## Please don't submit
+## Licensing
 
-- Code copied from projects whose licenses aren't GPL-3.0 compatible
-- Anything you don't have the right to share
-- Anything that includes secrets or personal data
+All code is Copyright (C) 2026 Devill and licensed under GPL-3.0-only. Because
+there are no outside contributions, there is no contributor license agreement
+and no third-party copyright to track.

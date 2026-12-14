@@ -39,6 +39,6 @@ Write to **contact@dvx.asia** and include:
 - Until you have a signed agreement, only the GPL-3.0 applies to you.
 - You'll get a reply as soon as possible, but there's no guaranteed response
   time.
-- This is only possible for code where all the copyright holders have agreed.
-  Parts contributed by others may be excluded, or may need their own
-  permission. See [CONTRIBUTING.md](CONTRIBUTING.md).
+- Because every line is authored by Devill, separate terms can cover the whole
+  project. No third-party contributions are accepted, so there are no other
+  copyright holders to consult. See [CONTRIBUTING.md](CONTRIBUTING.md).

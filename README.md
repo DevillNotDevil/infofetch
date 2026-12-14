@@ -236,6 +236,12 @@ internal/term     tty, size and colour depth
 See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the data flow and the
 rules that keep detection side-effect free.
 
+## Contributing
+
+InfoFetch is developed solely by its author. External code contributions are
+not accepted; bug reports are welcome through the issue tracker. See
+[CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## License
 
 Devill's InfoFetch is free software licensed under the **GNU General Public
@@ -247,7 +253,7 @@ License, version 3 only** (GPL-3.0-only).
   modifying
 - [ALTERNATIVE-LICENSING.md](ALTERNATIVE-LICENSING.md) — separate licensing
   options
-- [CONTRIBUTING.md](CONTRIBUTING.md) — how contributions are licensed
+- [CONTRIBUTING.md](CONTRIBUTING.md) — contribution policy (owner-only)
 
 There are no bundled third-party libraries or copied source files. Names such
 as Ubuntu, Arch, Fedora and Windows belong to their respective owners; the

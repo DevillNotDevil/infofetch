@@ -145,8 +145,9 @@ details.
 ## Contributing and other licenses
 
 **Can I contribute?**
-Please do. See [CONTRIBUTING.md](CONTRIBUTING.md) for the terms contributions
-come under.
+No. InfoFetch is developed solely by its author; external code contributions
+aren't accepted. Bug reports are welcome through the issue tracker. See
+[CONTRIBUTING.md](CONTRIBUTING.md).
 
 **Can I get a different license, for example to avoid sharing source?**
 Possibly. The copyright holder may be able to offer separate terms. See
