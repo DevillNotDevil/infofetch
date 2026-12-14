@@ -10,7 +10,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/devill/infofetch/internal/sysinfo"
+	"github.com/DevillNotDevil/infofetch/internal/sysinfo"
 )
 
 func modTitle(_ *sysinfo.Info, _ Options) []Field { return nil }

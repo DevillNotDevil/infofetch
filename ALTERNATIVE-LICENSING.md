@@ -23,7 +23,7 @@ everyone.
 
 ## How to ask
 
-Write to **devill@users.noreply.github.com** and include:
+Write to **contact@dvx.asia** and include:
 
 1. Who you are and the name of your organization
 2. What you want to use the software for, in a few sentences

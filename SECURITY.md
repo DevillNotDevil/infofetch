@@ -6,8 +6,8 @@ Security fixes are applied to the latest release on the `main` branch.
 
 ## Reporting
 
-Please report suspected vulnerabilities privately to the maintainer rather than
-opening a public issue. Include the version (`infofetch --version`), platform,
+Please report suspected vulnerabilities privately to **contact@dvx.asia** rather
+than opening a public issue. Include the version (`infofetch --version`), platform,
 the exact command, and the relevant part of `infofetch --doctor`. Allow a
 reasonable amount of time for a fix before disclosure.
 

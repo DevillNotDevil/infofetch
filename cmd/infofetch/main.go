@@ -7,7 +7,7 @@ package main
 import (
 	"os"
 
-	"github.com/devill/infofetch/internal/app"
+	"github.com/DevillNotDevil/infofetch/internal/app"
 )
 
 func main() {

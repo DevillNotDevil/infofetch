@@ -7,9 +7,9 @@ import (
 	"encoding/json"
 	"time"
 
-	"github.com/devill/infofetch/internal/config"
-	"github.com/devill/infofetch/internal/field"
-	"github.com/devill/infofetch/internal/sysinfo"
+	"github.com/DevillNotDevil/infofetch/internal/config"
+	"github.com/DevillNotDevil/infofetch/internal/field"
+	"github.com/DevillNotDevil/infofetch/internal/sysinfo"
 )
 
 // Trace is the machine-readable form of one detection probe.

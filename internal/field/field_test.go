@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/devill/infofetch/internal/sysinfo"
+	"github.com/DevillNotDevil/infofetch/internal/sysinfo"
 )
 
 func sample() *sysinfo.Info {

@@ -10,11 +10,11 @@ import (
 	"unicode"
 	"unicode/utf8"
 
-	"github.com/devill/infofetch/internal/config"
-	"github.com/devill/infofetch/internal/field"
-	"github.com/devill/infofetch/internal/logos"
-	"github.com/devill/infofetch/internal/style"
-	"github.com/devill/infofetch/internal/sysinfo"
+	"github.com/DevillNotDevil/infofetch/internal/config"
+	"github.com/DevillNotDevil/infofetch/internal/field"
+	"github.com/DevillNotDevil/infofetch/internal/logos"
+	"github.com/DevillNotDevil/infofetch/internal/style"
+	"github.com/DevillNotDevil/infofetch/internal/sysinfo"
 )
 
 // Options controls the text renderer.

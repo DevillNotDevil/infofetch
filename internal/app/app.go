@@ -12,15 +12,15 @@ import (
 	"runtime"
 	"strings"
 
-	"github.com/devill/infofetch/internal/cli"
-	"github.com/devill/infofetch/internal/config"
-	"github.com/devill/infofetch/internal/field"
-	"github.com/devill/infofetch/internal/logos"
-	"github.com/devill/infofetch/internal/render"
-	"github.com/devill/infofetch/internal/style"
-	"github.com/devill/infofetch/internal/sysinfo"
-	"github.com/devill/infofetch/internal/term"
-	"github.com/devill/infofetch/internal/version"
+	"github.com/DevillNotDevil/infofetch/internal/cli"
+	"github.com/DevillNotDevil/infofetch/internal/config"
+	"github.com/DevillNotDevil/infofetch/internal/field"
+	"github.com/DevillNotDevil/infofetch/internal/logos"
+	"github.com/DevillNotDevil/infofetch/internal/render"
+	"github.com/DevillNotDevil/infofetch/internal/style"
+	"github.com/DevillNotDevil/infofetch/internal/sysinfo"
+	"github.com/DevillNotDevil/infofetch/internal/term"
+	"github.com/DevillNotDevil/infofetch/internal/version"
 )
 
 // Run executes one InfoFetch invocation and returns a process exit code.

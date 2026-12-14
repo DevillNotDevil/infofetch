@@ -75,7 +75,7 @@ trap 'rm -rf "$tmp"' EXIT INT TERM
 
 echo "Building infofetch $version"
 GOFLAGS=${GOFLAGS:-} go build -trimpath \
-	-ldflags "-s -w -X github.com/devill/infofetch/internal/version.Version=$version" \
+	-ldflags "-s -w -X github.com/DevillNotDevil/infofetch/internal/version.Version=$version" \
 	-o "$tmp/infofetch" ./cmd/infofetch
 
 mkdir -p "$bindir" "$mandir"

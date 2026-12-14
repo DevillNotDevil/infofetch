@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/devill/infofetch/internal/config"
+	"github.com/DevillNotDevil/infofetch/internal/config"
 )
 
 func TestParseDefaults(t *testing.T) {

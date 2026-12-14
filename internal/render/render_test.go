@@ -8,10 +8,10 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/devill/infofetch/internal/config"
-	"github.com/devill/infofetch/internal/field"
-	"github.com/devill/infofetch/internal/style"
-	"github.com/devill/infofetch/internal/sysinfo"
+	"github.com/DevillNotDevil/infofetch/internal/config"
+	"github.com/DevillNotDevil/infofetch/internal/field"
+	"github.com/DevillNotDevil/infofetch/internal/style"
+	"github.com/DevillNotDevil/infofetch/internal/sysinfo"
 )
 
 func fixture() (*sysinfo.Info, []field.Field) {

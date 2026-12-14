@@ -67,7 +67,7 @@ make build            # -> ./bin/infofetch
 sudo make install     # -> /usr/local/bin/infofetch
 
 # Or with the Go toolchain
-go install github.com/devill/infofetch/cmd/infofetch@latest
+go install github.com/DevillNotDevil/infofetch/cmd/infofetch@latest
 
 # Or the POSIX installer (builds, then copies)
 ./install.sh                # /usr/local

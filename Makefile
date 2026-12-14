@@ -11,9 +11,9 @@ BINDIR    ?= $(PREFIX)/bin
 MANDIR    ?= $(PREFIX)/share/man/man1
 
 LDFLAGS := -s -w \
-	-X github.com/devill/infofetch/internal/version.Version=$(VERSION) \
-	-X github.com/devill/infofetch/internal/version.Commit=$(COMMIT) \
-	-X github.com/devill/infofetch/internal/version.BuildDate=$(BUILD_DATE)
+	-X github.com/DevillNotDevil/infofetch/internal/version.Version=$(VERSION) \
+	-X github.com/DevillNotDevil/infofetch/internal/version.Commit=$(COMMIT) \
+	-X github.com/DevillNotDevil/infofetch/internal/version.BuildDate=$(BUILD_DATE)
 
 SOURCES := $(shell find cmd internal -name '*.go')
 

@@ -8,7 +8,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/devill/infofetch/internal/sysinfo"
+	"github.com/DevillNotDevil/infofetch/internal/sysinfo"
 )
 
 // Kind tells the renderer how to draw a field.

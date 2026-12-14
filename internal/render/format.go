@@ -7,9 +7,9 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/devill/infofetch/internal/config"
-	"github.com/devill/infofetch/internal/field"
-	"github.com/devill/infofetch/internal/sysinfo"
+	"github.com/DevillNotDevil/infofetch/internal/config"
+	"github.com/DevillNotDevil/infofetch/internal/field"
+	"github.com/DevillNotDevil/infofetch/internal/sysinfo"
 )
 
 // Format renders a user template such as "{os} · {kernel} · {memory}".

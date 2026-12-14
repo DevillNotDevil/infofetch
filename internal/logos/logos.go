@@ -12,7 +12,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/devill/infofetch/internal/style"
+	"github.com/DevillNotDevil/infofetch/internal/style"
 )
 
 //go:embed assets/logos/*.txt

@@ -12,8 +12,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/devill/infofetch/internal/field"
-	"github.com/devill/infofetch/internal/style"
+	"github.com/DevillNotDevil/infofetch/internal/field"
+	"github.com/DevillNotDevil/infofetch/internal/style"
 )
 
 // Config is the merged configuration used by the renderer.
@@ -511,7 +511,7 @@ func (c Config) Render() string {
 func Generate() string {
 	var b strings.Builder
 	b.WriteString("# Devill's InfoFetch configuration\n")
-	b.WriteString("# Docs: https://github.com/devill/infofetch/blob/main/docs/CONFIGURATION.md\n")
+	b.WriteString("# Docs: https://github.com/DevillNotDevil/infofetch/blob/main/docs/CONFIGURATION.md\n")
 	b.WriteString("# Every key below is optional; delete a line to use the built-in default.\n\n")
 	b.WriteString("# Logo: auto, none, small, a distro name, or a path to a text file.\n")
 	b.WriteString("# logo_position: left, right, top or none.\n")

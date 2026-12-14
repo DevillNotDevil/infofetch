@@ -155,4 +155,4 @@ to use the software commercially, only if you can't or don't want to follow the
 GPL's sharing rules.
 
 **I think someone is breaking the license.**
-Please write to devill@users.noreply.github.com.
+Please write to contact@dvx.asia.
