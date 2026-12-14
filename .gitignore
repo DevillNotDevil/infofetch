@@ -1,0 +1,19 @@
+# Build output
+/bin/
+/dist/
+/infofetch
+/infofetch.exe
+*.exe
+*.test
+*.out
+coverage.*
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Local configuration
+/config.ini
+!examples/config.ini

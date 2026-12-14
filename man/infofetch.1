@@ -1,0 +1,242 @@
+.TH INFOFETCH 1 "2026-12-14" "infofetch 1.0.0" "User Commands"
+.SH NAME
+infofetch \- detailed, fast system information for the terminal
+.SH SYNOPSIS
+.B infofetch
+.RI [ options ]
+.RI [ module ...]
+.SH DESCRIPTION
+.B infofetch
+prints a compact system summary: operating system, hardware, desktop session,
+resource usage, network and more.
+It reads Linux interfaces such as
+.IR /proc ,
+.I /sys
+and DMI directly and does not require cgo or external libraries.
+.PP
+Positional arguments replace the configured module list.
+Modules with no available data are omitted.
+No network access occurs unless
+.B \-\-public\-ip
+is given.
+.SH OPTIONS
+.SS Layout
+.TP
+.BI \-\-logo " NAME"
+Logo name,
+.BR auto ,
+.BR none ,
+.BR small ,
+or a path to a text file.
+.TP
+.B \-\-no\-logo
+Hide the logo; same as
+.BR \-\-logo\ none .
+.TP
+.BI \-\-logo\-position " POS"
+.BR left " (default), " right ", " top " or " none .
+.TP
+.BI \-\-logo\-padding " N"
+Spaces between the logo and the text.
+.TP
+.B \-\-no\-title
+Hide the user@host heading.
+.TP
+.BI \-\-separator " TEXT"
+Text between key and value.
+.TP
+.BI \-\-key\-width " N"
+Fixed key column; 0 aligns to the longest key.
+.TP
+.BI \-\-width " N"
+Output width; 0 uses the terminal or COLUMNS.
+.TP
+.B \-\-no\-wrap
+Do not wrap long values.
+.TP
+.B \-\-no\-unicode
+Use ASCII underline, bars and substitutions.
+.TP
+.B \-\-no\-bars
+Hide usage bars.
+.TP
+.BI \-\-bar\-width " N"
+Bar width in cells.
+.SS Colour
+.TP
+.BI \-\-color " MODE"
+.BR auto " (default), " always " or " never .
+.TP
+.BI \-\-accent " COLOUR"
+Accent colour.
+.B auto
+follows the distribution or logo.
+.TP
+.BI \-\-key\-color " COLOUR"
+Colour of module names.
+.TP
+.BI \-\-value\-color " COLOUR"
+Colour of values.
+.TP
+.BI \-\-title\-color " COLOUR"
+Colour of the heading.
+.TP
+.B \-\-list\-colors
+List supported colour names with swatches.
+.SS Modules
+.TP
+.BI \-\-structure " LIST"
+Comma or space separated module list.
+.TP
+.BI \-\-add " LIST"
+Append modules. May be repeated.
+.TP
+.BI \-\-remove " LIST"
+Remove modules. May be repeated.
+.TP
+.BI \-\-preset " NAME"
+One of
+.BR default ,
+.BR minimal ,
+.BR server ,
+.BR gaming ,
+.BR dev ,
+.BR full .
+.TP
+.B \-\-list\-modules
+List module IDs and descriptions.
+.TP
+.B \-\-list\-presets
+List presets and their modules.
+.TP
+.BI \-\-disk\-folders " LIST"
+Mount points for the disk module.
+.TP
+.B \-\-disk\-all
+Include every real local filesystem.
+.TP
+.B \-\-public\-ip
+Look up the external address over HTTPS.
+.TP
+.B \-\-cpu\-usage
+Sample CPU utilisation for about 150 ms.
+.TP
+.B \-\-git
+Show the repository containing the working directory.
+.TP
+.B \-\-git\-dirty
+Mark uncommitted changes; runs git status.
+.SS Output
+.TP
+.B \-\-json
+Emit a structured JSON document.
+.TP
+.BI \-\-format " TEMPLATE"
+Expand {module} placeholders into one line.
+.TP
+.BI \-\-temp\-unit " c|f|k"
+Temperature unit.
+.TP
+.BI \-\-uptime\-format " human|short|seconds"
+Uptime style.
+.TP
+.BI \-\-users\-max " N"
+Usernames shown before +N.
+.SS Configuration and diagnostics
+.TP
+.BI \-\-config " PATH"
+Use this configuration file; it must exist.
+.TP
+.B \-\-no\-config
+Ignore configuration files.
+.TP
+.B \-\-gen\-config
+Write a starter configuration. Refuses to overwrite without
+.BR \-\-force .
+.TP
+.B \-\-force
+Allow
+.B \-\-gen\-config
+to overwrite.
+.TP
+.B \-\-print\-config
+Print the merged configuration.
+.TP
+.B \-\-doctor
+Show every probe, its source, result and timing.
+.TP
+.B \-\-list\-logos
+List built-in and user logos.
+.TP
+.BR \-\-version ", " \-v
+Print version, platform and Go runtime.
+.TP
+.BR \-\-help ", " \-h
+Print help.
+.SH ENVIRONMENT
+.TP
+.B INFOFETCH_CONFIG
+Configuration path, with the same precedence as
+.BR \-\-config .
+.TP
+.B NO_COLOR
+Disable colour in auto mode when present.
+.TP
+.B CLICOLOR_FORCE
+Force colour when non-empty and not 0.
+.TP
+.B CLICOLOR
+Set to 0 to disable colour in auto mode.
+.TP
+.B COLUMNS ", " LINES
+Fallbacks when stdout is not a terminal.
+.TP
+.B COLORTERM ", " TERM
+Used to choose 24-bit, 256-colour or 16-colour output.
+.SH FILES
+.TP
+.I $XDG_CONFIG_HOME/infofetch/config.ini
+Default configuration.
+.TP
+.I ~/.config/infofetch/logos/NAME.txt
+Custom logo art.
+.SH "EXIT STATUS"
+.TP
+.B 0
+Success.
+.TP
+.B 1
+Configuration or file error.
+.TP
+.B 2
+Usage error: unknown flag, value, module or placeholder.
+.SH EXAMPLES
+.TP
+.B infofetch
+Print the default fetch.
+.TP
+.B infofetch \-\-preset full \-\-logo arch
+Use the full module list with the Arch logo.
+.TP
+.B infofetch os kernel memory disk
+Print only the listed modules.
+.TP
+.B infofetch \-\-format '{os} | {kernel} | {memory}'
+One-line summary for a status bar.
+.TP
+.B infofetch \-\-json | jq .fields
+Consume structured output.
+.TP
+.B infofetch \-\-doctor
+Diagnose detection problems.
+.SH NOTES
+The default configuration is documented in the project's
+.I docs/CONFIGURATION.md
+and module data keys in
+.IR docs/MODULES.md .
+.PP
+InfoFetch is licensed under the GNU General Public License version 3 only.
+.SH "SEE ALSO"
+.BR uname (1),
+.BR lscpu (1),
+.BR lspci (8)

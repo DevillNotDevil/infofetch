@@ -1,0 +1,37 @@
+Copyright (C) 2026 Devill (https://github.com/devill/infofetch)
+
+Devill's InfoFetch is free software: you can redistribute it and/or modify it
+under the terms of the GNU General Public License version 3, as published by
+the Free Software Foundation. See the LICENSE file or
+https://www.gnu.org/licenses/gpl-3.0.html
+
+Devill's InfoFetch is distributed in the hope that it will be useful, but
+WITHOUT ANY WARRANTY, without even the implied warranty of MERCHANTABILITY or
+FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more
+details.
+
+If you share this software or a modified version of it, please keep this
+notice, the copyright lines and the LICENSE file with it. The GPL requires you
+to keep them. See FAQ-LICENSING.md for what else you need to do.
+
+Third-party components
+  None. Devill's InfoFetch is built using only the Go standard library. It reads
+  public system interfaces (/proc, /sys, DMI, utmp) at runtime and optionally
+  calls small system utilities that are already installed (for example
+  `xrandr`, `gsettings`, `iwgetid`, `lspci`). Those utilities are separate
+  programs; they are not bundled, linked or redistributed with this project,
+  and they remain under their own licenses.
+
+Credits
+  Inspired by neofetch (MIT) and fastfetch (MIT). Both projects showed what a
+  good system fetch can feel like; no code from either project is included.
+  InfoFetch is an independent implementation written from scratch in Go.
+
+  Logo artwork in assets/logos is original to this project and is covered by
+  the project license.
+
+Trademarks
+  Names and logos of this project and its author are not licensed for use under
+  the GPL. Other product and company names mentioned here belong to their
+  respective owners, and this project isn't affiliated with or endorsed by
+  them.
